@@ -1,4 +1,5 @@
 Pertinent Infomation:
+
 Robot combat is a mode of robot competition in which custom-built machines fight using various methods to incapacitate each other. The machines have generally been remote-controlled vehicles rather than autonomous robots. 
 Robot combat competitions have been made into television series, including Robot War in the UK and Battlebots in the US. These shows were originally broadcast in the late 1990s to early 2000s and experienced revivals in the mid-2010s. As well as televised competitions, smaller robot combat events are staged for live audiences such as those organized by the Robot Fighting League.
 Robot builders are generally hobbyists and the complexity and cost of their machines can vary substantially. Robot combat uses weight classes, with the heaviest robots able to exert more power and destructive capabilities. The rules of competitions are designed for the safety of the builders, operators, and spectators while also providing for an entertaining spectacle. Robot combat arenas are generally surrounded by a bulletproof screen.
