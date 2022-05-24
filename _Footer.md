@@ -1,4 +1,4 @@
-|Sl.no|Functions from User Perspective|****Function from Designer Perspective|
+|Sl.no|Functions from User Perspective|Function from Designer Perspective|
 |----|--------------------|------------------------|
 |1.|To work for more hours|Battery capacity and battery backup|
 |2.|lift the other battle bots|power required for lifting|
