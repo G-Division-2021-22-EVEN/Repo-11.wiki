@@ -1,15 +1,15 @@
 # PUGH CHART : 
 
-|Design objectives| Weight| Design 1| Design 2| Design 3| Design 4|
-|-----------------|-------|---------|---------|---------|---------| 
-|01.|Ease of use| Datum
-|02.|Use of standard parts| Datum
-|03.|Cost| Datum
-|04.|Space occupied| Datum
-|05.|Product quality| Datum
-|06.|-ve score| -
-|07.|+ve score| -
-|08.|total| -
+Slno|Design objectives| Weight| Design 1| Design 2| Design 3| Design 4|
+|----|-----------------|-------|---------|---------|---------|---------| 
+|01.|Ease of use|9|
+|02.|Use of standard parts|7|
+|03.|Cost|8|
+|04.|Space occupied|8|
+|05.|Product quality|8|
+|06.|-ve score|-|
+|07.|+ve score|-|
+|08.|total|-|
 
 
 ## 5.1 JUSTIFICATIONS FOR SCORE GIVEN : 
